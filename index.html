@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/css/output.css">
+    <title>Tailwind css - landing page formation</title>
+</head>
+
+<body>
+
+    <video 
+        src="./src/assets/images/welcome.mp4"
+        autoplay
+        class="absolute -z-10 h-screen w-full object-cover"
+        loop
+        muted>
+    </video>
+
+    <main class="container mx-auto min-h-screen flex flex-col">
+        <header class="flex items-center justify-between pt-5">
+        <nav>
+            <ul class="flex gap-5 text-gray-500">
+                <li><a class="underline" href="">BUSY BAR</a></li>
+                <li><a class="underline" href="">Boutique</a></li>
+                <li><a class="underline" href="">Telechargement</a></li>
+                <li><a class="underline" href="">Vlof</a></li>
+            </ul>
+        </nav>
+        <img src="./src/assets/images/badge.svg" 
+            alt=""
+            class="w-52 grayscale-100 hover:grayscale-0 duration-200 hover:-translate-y-3 "
+        >
+        </header>
+        <section class="flex flex-col max-w-[550px] mx-auto mt-[40vh] text-xl grow">
+            <p><span class="font-black dark:hidden">BUSY - BAR</span> Lorem ipsum dolor sit amet, consectetur
+                adipisicing elit. Explicabo consequatur cumque quod veritatis qui iure odit sequi
+                pariatur illo, eaque itaque eius mollitia unde, iusto distinctio officiis. Aspernatur, 
+                libero incidunt.
+            </p>
+            <button class="bg-orange-400 text-white px-14 py-4 rounded-lg hover:bg-black duration-1000  cursor-pointer mx-auto block mt-10" >acheter</button>
+        </section>
+        <section class="grid gap-5 pb-5 opacity-80 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mt-31 md:mt-0">
+            <div class="flex items-start jus">
+                <img class="w-14" src="./src/assets/images/feature-one.svg" alt="feature-one">
+                <div>
+                    <h1 class="text-xl">Outil de producticité</h1>
+                    <p class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+            </div>
+            <div class="flex items-start jus">
+                <img class="w-14" src="./src/assets/images/feature-two.svg" alt="feature-one">
+                <div>
+                    <h1 class="text-xl">Outil de producticité</h1>
+                    <p class="text-sm ">Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+            </div>
+            <div class="flex items-start jus">
+                <img class="w-14" src="./src/assets/images/feature-three.svg" alt="feature-one">
+                <div>
+                    <h1 class="text-xl">Outil de producticité</h1>
+                    <p class="text-sm ">Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+            </div>
+            <div class="flex items-start jus">
+                <img class="w-14" src="./src/assets/images/feature-four.svg" alt="feature-one">
+                <div>
+                    <h1 class="text-xl">Outil de producticité</h1>
+                    <p class="text-sm ">Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="flex h-screen">
+       <div class="w-1/2 flex items-center p-10">
+           <div>
+                <h2 class="text-5xl">Montrew que vous etes occupe</h2>
+                <p class="text-sm mt-5">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum magni quia voluptates impedit deserunt sit recusandae velit  </p>
+
+                <div class="flex items-end mt-10" >
+                    <img src="./src/assets/images/demo-one.png" alt="demo-one" class="w-32 h-32 object-contain">
+                    <div>
+                        <h3>Activation instantanee</h3>
+                        <p class="text-sm mt-1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum magni quia voluptates impedit deserunt sit recusandae velit  </p>
+                    </div>
+                </div>
+
+                <div class="flex items-end mt-5" >
+                    <img src="./src/assets/images/demo-two.png" alt="demo-one" class="w-32 h-32 object-contain">
+                    <div>
+                        <h3>set timer</h3>
+                        <p class="text-sm mt-1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum magni quia voluptates impedit deserunt sit recusandae velit  </p>
+                    </div>
+                </div>
+           </div>
+       </div> 
+       <div class="w-1/2 relative">
+            <video 
+                src="./src/assets/images/busy.mp4"
+                autoplay
+                class="absolute -z-10 h-screen w-full object-cover"
+                loop
+                muted>
+            </video>
+       </div>
+    </section>
+</body>
+</html>
